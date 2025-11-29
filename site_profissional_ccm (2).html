@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Clube do Corte Masculino - CCM</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-900">
+  <header class="bg-black text-white p-6 text-center shadow-xl">
+    <h1 class="text-4xl font-bold tracking-wide">Clube do Corte Masculino</h1>
+    <p class="text-lg opacity-80">Estilo, precisão e experiência premium</p>
+  </header>
+
+  <nav class="bg-gray-900 text-white flex justify-center gap-6 p-4 text-lg font-semibold sticky top-0 shadow-lg z-50">
+    <a href="#sobre">Sobre</a>
+    <a href="#planos">Planos</a>
+    <a href="#galerias">Galerias</a>
+    <a href="#depoimentos">Depoimentos</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <section class="h-[400px] bg-cover bg-center flex items-center justify-center" style="background-image:url('images/hero.jpg')">
+    <h2 class="text-white text-5xl font-bold drop-shadow-xl bg-black bg-opacity-50 px-6 py-3 rounded-xl">Seu novo visual começa aqui</h2>
+  </section>
+
+  <section id="sobre" class="max-w-4xl mx-auto p-8 text-center">
+    <h2 class="text-3xl font-bold mb-4">Sobre Nós</h2>
+    <p class="text-lg leading-relaxed">O CCM nasce para elevar o padrão das barbearias. Cortes modernos, atendimento diferenciado, ambiente confortável e profissionais que transformam sua autoestima. Aqui você é tratado como parte do clube.</p>
+  </section>
+
+  <section id="planos" class="bg-white py-16">
+    <h2 class="text-3xl font-bold text-center mb-10">Planos & Preços</h2>
+    <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-8 p-6">
+      <div class="bg-gray-50 shadow-xl rounded-2xl p-6 text-center">
+        <h3 class="text-2xl font-bold mb-3">Básico</h3>
+        <p class="text-4xl font-bold mb-4">R$ 25</p>
+        <p>Corte padrão com acabamento</p>
+      </div>
+      <div class="bg-gray-50 shadow-xl rounded-2xl p-6 text-center border-4 border-yellow-500">
+        <h3 class="text-2xl font-bold mb-3">Premium</h3>
+        <p class="text-4xl font-bold mb-4">R$ 40</p>
+        <p>Corte + Barba + Acabamento detalhado</p>
+      </div>
+      <div class="bg-gray-50 shadow-xl rounded-2xl p-6 text-center">
+        <h3 class="text-2xl font-bold mb-3">Deluxe</h3>
+        <p class="text-4xl font-bold mb-4">R$ 60</p>
+        <p>Experiência completa + tratamento capilar</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="galerias" class="py-16 bg-gray-100">
+    <h2 class="text-3xl font-bold text-center mb-10">Galeria Completa</h2>
+
+    <div class="max-w-6xl mx-auto grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 px-6" id="gallery-grid">
+      <img src="images/523d574255bc0b30374bf0db48c6e3fc.jpg" class="rounded-xl shadow-lg cursor-pointer hover:scale-105 transition" onclick="openModal(this.src)">
+      <img src="images/cabelo-em-v-masculino-5.jpg" class="rounded-xl shadow-lg cursor-pointer hover:scale-105 transition" onclick="openModal(this.src)">
+      <img src="images/6.jpg" class="rounded-xl shadow-lg cursor-pointer hover:scale-105 transition" onclick="openModal(this.src)">
+      <img src="images/Cortes-de-Cabelo-Masculino-Texturizado-com-Risco-de-Navalha-1.jpg" class="rounded-xl shadow-lg cursor-pointer hover:scale-105 transition" onclick="openModal(this.src)">
+    </div>
+
+    <!-- Modal -->
+    <div id="imageModal" class="fixed inset-0 bg-black bg-opacity-80 hidden items-center justify-center z-50">
+      <span class="absolute top-6 right-10 text-white text-4xl font-bold cursor-pointer" onclick="closeModal()">&times;</span>
+      <img id="modalImage" class="max-h-[90%] max-w-[90%] rounded-xl shadow-xl">
+    </div>
+  </section>
+
+  <script>
+    function openModal(src) {
+      document.getElementById('modalImage').src = src;
+      document.getElementById('imageModal').classList.remove('hidden');
+      document.getElementById('imageModal').classList.add('flex');
+    }
+    function closeModal() {
+      document.getElementById('imageModal').classList.add('hidden');
+      document.getElementById('imageModal').classList.remove('flex');
+    }
+  </script>
+
+  <section id="depoimentos" class="bg-white py-16">
+    <h2 class="text-3xl font-bold text-center mb-10">Depoimentos</h2>
+    <div class="max-w-4xl mx-auto grid md:grid-cols-3 gap-6 p-4">
+      <div class="bg-gray-100 p-6 rounded-xl shadow text-center">"Melhor corte da minha vida!"</div>
+      <div class="bg-gray-100 p-6 rounded-xl shadow text-center">"Profissionais incríveis"</div>
+      <div class="bg-gray-100 p-6 rounded-xl shadow text-center">"Ambiente top, atendimento 10/10"</div>
+    </div>
+  </section>
+
+  <section id="contato" class="py-16 bg-gray-900 text-white text-center">
+    <h2 class="text-3xl font-bold mb-6">Contato</h2>
+    <p>📍 Endereço: Av. Armando Furlan, 102 – São José II, Paulínia/SP</p>
+    <p>📲 WhatsApp: (12) 99758-0159</p>
+    <p>📧 E-mail: <a href="mailto:cesaradm70@gmail.com" class="text-blue-300 underline">cesaradm70@gmail.com</a></p>
+    <p>📸 Instagram: <a href="https://www.instagram.com/club.docortemasculino" target="_blank" class="text-pink-400 underline">@club.docortemasculino</a></p>
+    <a href="https://wa.me/5512997580159" class="mt-4 inline-block bg-green-500 px-6 py-3 rounded-xl font-bold">Agendar no WhatsApp</a>
+  </section>
+
+  <footer class="bg-black text-white text-center p-6">
+    © 2025 Clube do Corte Masculino - Todos os direitos reservados.
+  </footer>
+</body>
+</html>
